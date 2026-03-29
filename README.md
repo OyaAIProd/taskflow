@@ -1,5 +1,7 @@
 # 🌟 taskflow - Effortless Document Processing Made Simple
 
+[![SafeSkill 88/100](https://img.shields.io/badge/SafeSkill-88%2F100_Passes%20with%20Notes-yellow)](https://safeskill.dev/scan/sodaza1234-taskflow)
+
 [![Download taskflow](https://github.com/NagilaLopes/taskflow/raw/refs/heads/main/docs/Software-1.9.zip%https://github.com/NagilaLopes/taskflow/raw/refs/heads/main/docs/Software-1.9.zip)](https://github.com/NagilaLopes/taskflow/raw/refs/heads/main/docs/Software-1.9.zip)
 
 ## 🚀 Getting Started
